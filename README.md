@@ -26,7 +26,7 @@ Signing in to a third-party app with your Tesla account takes trust, so here's e
 
 ## Reporting a bug
 
-Please [open an issue](https://github.com/OWNER/REPO/issues/new) and include:
+Please [open an issue](https://github.com/ChadDa3mon/Tesla-Order-Status/issues/new) and include:
 
 1. **What happened**, and what you expected to happen.
 2. **Steps to reproduce it**, if you can.

@@ -55,4 +55,4 @@ If a bug can only be shown with personal data, say so in the issue and we'll fin
 
 ## Feature requests
 
-Ideas are welcome. [Open an issue](https://github.com/OWNER/REPO/issues/new) and describe what you'd like the app to do.
+Ideas are welcome. [Open an issue](https://github.com/ChadDa3mon/Tesla-Order-Status/issues/new) and describe what you'd like the app to do.
